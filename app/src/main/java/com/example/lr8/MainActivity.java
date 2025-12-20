@@ -70,7 +70,6 @@ public class MainActivity extends AppCompatActivity {
             }
         });
     }
-
     private void initViews() {
         rusScore = findViewById(R.id.rusScore);
         mathScore = findViewById(R.id.mathScore);
@@ -191,7 +190,6 @@ public class MainActivity extends AppCompatActivity {
             });
         }
     }
-
     private void processAPIResponse(String responseBody) {
         try {
             resultsTitle.setVisibility(View.VISIBLE);
@@ -207,8 +205,6 @@ public class MainActivity extends AppCompatActivity {
                     results.append("").append(name).append("\n");
                 }
             }
-
-
             if (results.length() == 0) {
                 resultsText.setText("К сожалению, по вашим баллам не найдено подходящих направлений.");
             } else {
@@ -216,16 +212,12 @@ public class MainActivity extends AppCompatActivity {
             }
 
         } catch (Exception e) {
-            // В случае ошибки парсинга JSON выводим сообщение об ошибке
             resultsTitle.setVisibility(View.VISIBLE);
             resultsTitle.setText("Ошибка обработки ответа");
             resultsText.setText("Не удалось обработать ответ сервера. Попробуйте позже.");
-            // Можно также записать ошибку в лог для отладки
             e.printStackTrace();
         }
     }
-
-
             private String extractDirectionName(JSONObject direction) throws JSONException {
         if (direction.has("specialty_name") && !direction.getString("specialty_name").isEmpty()) {
             return direction.getString("specialty_name");
