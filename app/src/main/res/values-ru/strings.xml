@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Кулинарный Помощник</string>
+
+    <string name="btn_lang_en">English</string>
+    <string name="btn_lang_ru">Русский</string>
+    <string name="btn_lang_es">Español</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_breakfast">Завтрак</string>
+    <string name="filter_lunch">Обед</string>
+    <string name="filter_dinner">Ужин</string>
+    <string name="ingredients_label">Ингредиенты:</string>
+    <string name="steps_label">Шаги:</string>
+    <string name="language">Язык</string>
+    <string name="cuisine">Кухня</string>
+    <string name="type_of_dish">Тип блюда</string>
+    <string name="header_steps_label">Шаги</string>
+    <string name="header_ingredients_label">Ингридиенты</string>
+    <string name="filter_cuisine_european">Европейская</string>
+    <string name="filter_cuisine_slavic">Славянская</string>
+    <string name="filter_cuisine_italian">Итальянская</string>
+
+    <string name="rec_1_title">Овсянка с ягодами</string>
+    <string name="rec_1_ingr">Овсянка, Молоко, Клубника, Мёд</string>
+    <string name="rec_1_steps">1. Вскипятить молоко.\n2. Добавить хлопья.\n3. Варить 5 мин.\n4. Добавить ягоды.</string>
+
+
+    <string name="rec_2_title">Куриный суп</string>
+    <string name="rec_2_ingr">Курица, Картофель, Морковь, Вода, Соль</string>
+    <string name="rec_2_steps">1. Сварить курицу.\n2. Добавить овощи.\n3. Варить 20 мин.\n4. Подавать горячим.</string>
+
+
+    <string name="rec_3_title">Паста Карбонара</string>
+    <string name="rec_3_ingr">Спагетти, Бекон, Яйца, Сыр, Перец</string>
+    <string name="rec_3_steps">1. Сварить пасту.\n2. Обжарить бекон.\n3. Смешать яйца и сыр.\n4. Всё перемешать.</string>
+
+
+
+    <string name="rec_4_title">Пельмени</string>
+    <string name="rec_4_ingr">Яйцо, Мука, Говяжий фарш, Свиной фарш, Лук, Чеснок, Вода, Соль</string>
+    <string name="rec_4_steps">1. Приготовьте тесто.\n2. Подготовьте фарш для пельменей.\n3. Раскатайте кусочки теста в тонкие плоские лепешки.\n4. Выложите фарш в тесто и сложите его в форме полумесяца.\n5. Варите пельмени 20 минут.</string>
+
+
+</resources>

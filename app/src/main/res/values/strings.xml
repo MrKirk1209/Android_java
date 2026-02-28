@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Chef Helper</string>
+
+
+    <!-- Интерфейс -->
+    <string name="btn_lang_en">English</string>
+    <string name="btn_lang_ru">Русский</string>
+    <string name="btn_lang_es">Español</string>
+    <string name="filter_all">All</string>
+    <string name="filter_breakfast">Breakfast</string>
+    <string name="filter_lunch">Lunch</string>
+    <string name="filter_dinner">Dinner</string>
+    <string name="ingredients_label">Ingredients:</string>
+    <string name="steps_label">Steps:</string>
+    <string name="language">Language</string>
+    <string name="filter_cuisine_slavic">Slavic</string>
+    <string name="filter_cuisine_european">European</string>
+    <string name="filter_cuisine_italian">Italian</string>
+    <string name="cuisine">Cuisine</string>
+    <string name="type_of_dish">Type of dish</string>
+    <string name="header_steps_label">Steps</string>
+    <string name="header_ingredients_label">Ingredients</string>
+
+    <!-- Рецепт 1-->
+    <string name="rec_1_title">Oatmeal with Berries</string>
+    <string name="rec_1_ingr">Oats, Milk, Strawberry, Honey</string>
+    <string name="rec_1_steps">1. Boil milk.\n2. Add oats.\n3. Cook 5 mins.\n4. Add berries.</string>
+
+    <!-- Рецепт 2 (Обед) -->
+    <string name="rec_2_title">Chicken Soup</string>
+    <string name="rec_2_ingr">Chicken, Potato, Carrot, Water, Salt</string>
+    <string name="rec_2_steps">1. Boil chicken.\n2. Add veggies.\n3. Cook 20 mins.\n4. Serve hot.</string>
+
+    <!-- Рецепт 3 (Ужин) -->
+    <string name="rec_3_title">Pasta Carbonara</string>
+    <string name="rec_3_ingr">Spaghetti, Bacon, Eggs, Cheese, Pepper</string>
+    <string name="rec_3_steps">1. Boil pasta.\n2. Fry bacon.\n3. Mix eggs and cheese.\n4. Mix all together.</string>
+    <!-- Рецепт 4 (Обед) -->
+    <string name="rec_4_title">Dumplings</string>
+    <string name="rec_4_ingr">Egg, Wheat flour, Ground beef, Ground pork, Onion, Garlic, Water, Salt</string>
+    <string name="rec_4_steps">1. Prepare the dough.\n2. Prepare minced meat for dumplings.\n3. Roll out the pieces of dough into thin flat cakes.\n4. Place the minced meat into the dough and fold it into a crescent shape.\n5. Cook the dumplings for 20 minutes.</string>
+
+
+
+</resources>

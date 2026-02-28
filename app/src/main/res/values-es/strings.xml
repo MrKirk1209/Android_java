@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ayudante de Cocina</string>
+
+    <string name="btn_lang_en">English</string>
+    <string name="btn_lang_ru">Русский</string>
+    <string name="btn_lang_es">Español</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_breakfast">Desayuno</string>
+    <string name="filter_lunch">Almuerzo</string>
+    <string name="filter_dinner">Cena</string>
+    <string name="ingredients_label">Ingredientes:</string>
+    <string name="steps_label">Pasos:</string>
+    <string name="language">Idioma</string>
+    <string name="filter_cuisine_european">Europeo</string>
+    <string name="filter_cuisine_italian">Italiano</string>
+    <string name="filter_cuisine_slavic">Eslavo</string>
+    <string name="cuisine">Cocina</string>
+    <string name="type_of_dish">Tipo de plato</string>
+    <string name="header_steps_label">Pasos</string>
+    <string name="header_ingredients_label">Ingredientes</string>
+
+
+    <string name="rec_1_title">Avena con Bayas</string>
+    <string name="rec_1_ingr">Avena, Leche, Fresas, Miel</string>
+    <string name="rec_1_steps">1. Hervir leche.\n2. Añadir avena.\n3. Cocinar 5 min.\n4. Añadir bayas.</string>
+
+    <string name="rec_2_title">Sopa de Pollo</string>
+    <string name="rec_2_ingr">Pollo, Patata, Zanahoria, Agua, Sal</string>
+    <string name="rec_2_steps">1. Hervir pollo.\n2. Añadir verduras.\n3. Cocinar 20 min.\n4. Servir caliente.</string>
+
+
+    <string name="rec_3_title">Pasta Carbonara</string>
+    <string name="rec_3_ingr">Espagueti, Tocino, Huevos, Queso, Pimienta</string>
+    <string name="rec_3_steps">1. Hervir pasta.\n2. Freír tocino.\n3. Mezclar huevos y queso.\n4. Mezclar todo.</string>
+
+
+    <string name="rec_4_title">Albóndigas</string>
+    <string name="rec_4_ingr">Huevo, Harina, Carne molida de res, Carne molida de cerdo, Cebolla, Ajo, Agua, Sal</string>
+    <string name="rec_4_steps">1. Prepara la masa.\n2. Prepara el relleno para los albóndigas.\n3. Extiende los trozos de masa hasta formar tortas finas y planas.\n4. Coloca el relleno en la masa y dóblala en forma de medialuna.\n5. Cocina los albóndigas durante 20 minutos.</string>
+
+
+
+</resources>
