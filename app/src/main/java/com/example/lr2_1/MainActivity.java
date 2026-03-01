@@ -12,7 +12,11 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import java.util.ArrayList;
 import java.util.List;
+import android.media.MediaPlayer;
+import android.content.SharedPreferences;
 public class MainActivity extends AppCompatActivity {
+
+    MediaPlayer mPlayer;
     private RecyclerView recyclerView;
     private RecipeAdapter adapter;
     private List<Recipe> allRecipes;
@@ -22,17 +26,19 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
+
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+        if (savedInstanceState == null) {
+            playWelcomeSound();
+        }
+
         setupLanguageButtons();
-
-
         initData();
-
-
         recyclerView = findViewById(R.id.recyclerView);
 
         if (recyclerView != null) {
@@ -40,9 +46,27 @@ public class MainActivity extends AppCompatActivity {
             adapter = new RecipeAdapter(allRecipes);
             recyclerView.setAdapter(adapter);
         }
-
-
         setupFilters();
+    }
+    private void playOpenRecipeSound() {
+        try {
+            MediaPlayer mediaPlayer = MediaPlayer.create(this, R.raw.transition_sound);
+            mediaPlayer.setOnCompletionListener(MediaPlayer::release);
+            mediaPlayer.start();
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
+    private void playWelcomeSound() {
+        try {
+            MediaPlayer mediaPlayer = MediaPlayer.create(this, R.raw.welcome_sound);
+            mediaPlayer.setOnCompletionListener(mp -> {
+                mp.release();
+            });
+            mediaPlayer.start();
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
     private void setupLanguageButtons() {
 

@@ -19,6 +19,8 @@
     <string name="filter_cuisine_european">Европейская</string>
     <string name="filter_cuisine_slavic">Славянская</string>
     <string name="filter_cuisine_italian">Итальянская</string>
+    <string name="btn_play_audio">Слушать</string>
+    <string name="btn_stop_audio">Стоп</string>
 
     <string name="rec_1_title">Овсянка с ягодами</string>
     <string name="rec_1_ingr">Овсянка, Молоко, Клубника, Мёд</string>

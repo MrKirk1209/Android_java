@@ -20,6 +20,9 @@
     <string name="type_of_dish">Type of dish</string>
     <string name="header_steps_label">Steps</string>
     <string name="header_ingredients_label">Ingredients</string>
+    <string name="btn_play_audio">Play</string>
+    <string name="btn_stop_audio">Stop</string>
+
 
     <!-- Рецепт 1-->
     <string name="rec_1_title">Oatmeal with Berries</string>

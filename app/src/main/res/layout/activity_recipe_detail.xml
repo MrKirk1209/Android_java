@@ -62,6 +62,22 @@
             android:layout_height="wrap_content"
             android:textSize="16sp"
             android:text="..." />
+        <Button
+            android:id="@+id/btnPlayVoice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_play_audio"
+            android:backgroundTint="#FF6200EE"
+            android:textColor="@android:color/white"
+            android:visibility="gone"
+            android:layout_marginBottom="8dp"/>
 
+        <VideoView
+            android:id="@+id/videoViewRecipe"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:visibility="gone" />
     </LinearLayout>
 </ScrollView>

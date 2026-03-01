@@ -12,6 +12,18 @@ import java.util.List;
 public class RecipeAdapter extends RecyclerView.Adapter<RecipeAdapter.RecipeViewHolder> {
 
     private List<Recipe> recipeList;
+    private OnItemClickListener listener;
+
+
+    public interface OnItemClickListener {
+        void onItemClick(Recipe recipe);
+    }
+
+
+    public RecipeAdapter(List<Recipe> recipeList, OnItemClickListener listener) {
+        this.recipeList = recipeList;
+        this.listener = listener;
+    }
 
     public RecipeAdapter(List<Recipe> recipeList) {
         this.recipeList = recipeList;

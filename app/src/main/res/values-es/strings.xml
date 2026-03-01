@@ -19,7 +19,8 @@
     <string name="type_of_dish">Tipo de plato</string>
     <string name="header_steps_label">Pasos</string>
     <string name="header_ingredients_label">Ingredientes</string>
-
+    <string name="btn_play_audio">Jugar</string>
+    <string name="btn_stop_audio">Detener</string>
 
     <string name="rec_1_title">Avena con Bayas</string>
     <string name="rec_1_ingr">Avena, Leche, Fresas, Miel</string>
