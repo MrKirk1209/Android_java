@@ -22,6 +22,21 @@
     <string name="header_ingredients_label">Ingredients</string>
     <string name="btn_play_audio">Play</string>
     <string name="btn_stop_audio">Stop</string>
+    <string name="timer_start">Start</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_reset">Reset</string>
+    <string name="timer_default">00:00</string>
+    <string name="header_timers">Timers</string>
+    <string name="dialog_edit_time_title">Set time (minutes)</string>
+    <string name="dialog_btn_ok">OK</string>
+    <string name="dialog_btn_cancel">Cancel</string>
+
+    <string name="timer_boil_milk">Boil Milk</string>
+    <string name="timer_steep_oats">Steeping Oats</string>
+    <string name="timer_dough_rest">Dough Resting</string>
+    <string name="timer_boiling">Boiling</string>
+    <string name="timer_broth">Broth</string>
+    <string name="timer_chicken">Cooking chicken</string>
 
 
     <!-- Рецепт 1-->
@@ -41,7 +56,7 @@
     <!-- Рецепт 4 (Обед) -->
     <string name="rec_4_title">Dumplings</string>
     <string name="rec_4_ingr">Egg, Wheat flour, Ground beef, Ground pork, Onion, Garlic, Water, Salt</string>
-    <string name="rec_4_steps">1. Prepare the dough.\n2. Prepare minced meat for dumplings.\n3. Roll out the pieces of dough into thin flat cakes.\n4. Place the minced meat into the dough and fold it into a crescent shape.\n5. Cook the dumplings for 20 minutes.</string>
+    <string name="rec_4_steps">1. Prepare the dough.\n2. Prepare minced meat for dumplings.\n3. Roll out the pieces of dough into thin flat cakes.\n4. Place the minced meat into the dough and fold it into a crescent shape.\n5. Cook the dumplings for 10 minutes.</string>
 
 
 

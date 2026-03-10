@@ -2,6 +2,7 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:padding="16dp">
 
     <LinearLayout
@@ -17,8 +18,18 @@
             android:textSize="28sp"
             android:textStyle="bold"
             android:textColor="@android:color/black"
-            android:layout_marginBottom="16dp"
+            android:layout_marginBottom="8dp"
             android:text="Title" />
+
+        <Button
+            android:id="@+id/btnPlayVoice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_play_audio"
+            android:backgroundTint="#FF6200EE"
+            android:textColor="@android:color/white"
+            android:visibility="gone"
+            android:layout_marginBottom="8dp"/>
 
 
         <TextView
@@ -27,7 +38,7 @@
             android:layout_height="wrap_content"
             android:textSize="14sp"
             android:layout_marginBottom="16dp"
-            android:text="Breakfast | European" />
+            android:text="..." />
 
 
         <TextView
@@ -55,29 +66,115 @@
             android:textSize="18sp"
             android:layout_marginBottom="8dp"/>
 
-
         <TextView
             android:id="@+id/tvDetailSteps"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:textSize="16sp"
+            android:layout_marginBottom="24dp"
             android:text="..." />
-        <Button
-            android:id="@+id/btnPlayVoice"
-            android:layout_width="wrap_content"
+
+
+
+        <TextView
+            android:id="@+id/tvHeaderTimers"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/btn_play_audio"
-            android:backgroundTint="#FF6200EE"
-            android:textColor="@android:color/white"
+            android:text="@string/header_timers"
+            android:textStyle="bold"
+            android:textSize="20sp"
             android:visibility="gone"
             android:layout_marginBottom="8dp"/>
+
+
+        <LinearLayout
+            android:id="@+id/layoutTimer1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#EEE"
+            android:padding="8dp"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone">
+
+            <TextView android:id="@+id/tvTimer1Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Timer 1" android:textStyle="bold"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/timer1ClickArea"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_timer_rounded"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:layout_marginEnd="8dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <TextView
+                        android:id="@+id/tvTimer1Value"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="32sp"
+                        android:textColor="#311B92"
+                        android:textStyle="bold"
+                        android:text="05:00"/>
+
+                    <ImageView
+                        android:id="@+id/ivTimer1Pencil"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_marginStart="12dp"
+                        android:src="@drawable/pencil"
+                        app:tint="#673AB7" />
+                </LinearLayout>
+
+                <Button android:id="@+id/btnTimer1Start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/timer_start" android:layout_marginEnd="4dp"/>
+                <Button android:id="@+id/btnTimer1Pause" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/timer_pause" android:layout_marginEnd="4dp"/>
+                <Button android:id="@+id/btnTimer1Reset" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/timer_reset"/>
+            </LinearLayout>
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/layoutTimer2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#EEE"
+            android:padding="8dp"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone">
+
+            <TextView android:id="@+id/tvTimer2Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Timer 2" android:textStyle="bold"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvTimer2Value"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:textSize="32sp"
+                    android:textColor="@android:color/black"
+                    android:text="00:00"/>
+
+                <Button android:id="@+id/btnTimer2Start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/timer_start" android:layout_marginEnd="4dp"/>
+                <Button android:id="@+id/btnTimer2Pause" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/timer_pause" android:layout_marginEnd="4dp"/>
+                <Button android:id="@+id/btnTimer2Reset" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/timer_reset"/>
+            </LinearLayout>
+        </LinearLayout>
 
         <VideoView
             android:id="@+id/videoViewRecipe"
             android:layout_width="match_parent"
             android:layout_height="250dp"
             android:layout_gravity="center"
-            android:layout_marginTop="16dp"
             android:visibility="gone" />
+
     </LinearLayout>
 </ScrollView>

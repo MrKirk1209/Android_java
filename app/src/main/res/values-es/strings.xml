@@ -21,6 +21,22 @@
     <string name="header_ingredients_label">Ingredientes</string>
     <string name="btn_play_audio">Jugar</string>
     <string name="btn_stop_audio">Detener</string>
+    <string name="timer_start">Comenzar</string>
+    <string name="timer_pause">Pausa</string>
+    <string name="timer_reset">Reiniciar</string>
+    <string name="timer_default">00:00</string>
+    <string name="header_timers">Temporizadores</string>
+    <string name="dialog_edit_time_title">Establecer tiempo (minutos)</string>
+    <string name="dialog_btn_ok">ОК</string>
+    <string name="dialog_btn_cancel">Cancelar</string>
+
+    <string name="timer_boil_milk">Hervir leche</string>
+    <string name="timer_steep_oats">Remojo</string>
+    <string name="timer_dough_rest">Reposo de masa</string>
+    <string name="timer_boiling">Hirviendo</string>
+    <string name="timer_broth">Caldo</string>
+    <string name="timer_chicken">Сocinar pollo</string>
+
 
     <string name="rec_1_title">Avena con Bayas</string>
     <string name="rec_1_ingr">Avena, Leche, Fresas, Miel</string>
@@ -38,7 +54,7 @@
 
     <string name="rec_4_title">Albóndigas</string>
     <string name="rec_4_ingr">Huevo, Harina, Carne molida de res, Carne molida de cerdo, Cebolla, Ajo, Agua, Sal</string>
-    <string name="rec_4_steps">1. Prepara la masa.\n2. Prepara el relleno para los albóndigas.\n3. Extiende los trozos de masa hasta formar tortas finas y planas.\n4. Coloca el relleno en la masa y dóblala en forma de medialuna.\n5. Cocina los albóndigas durante 20 minutos.</string>
+    <string name="rec_4_steps">1. Prepara la masa.\n2. Prepara el relleno para los albóndigas.\n3. Extiende los trozos de masa hasta formar tortas finas y planas.\n4. Coloca el relleno en la masa y dóblala en forma de medialuna.\n5. Cocina los albóndigas durante 10 minutos.</string>
 
 
 
